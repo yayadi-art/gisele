@@ -1,0 +1,6 @@
+[
+{"id":"demo-q-civ","title":"مثال: ورقة أسئلة متعددة الاختيارات","stage":"qcm","subject":"القانون المدني","year":2024,"provenance":"official","review":"pending","rights":"cleared","file":null},
+{"id":"demo-w-civ","title":"مثال: موضوع اختبار كتابي","stage":"written","subject":"القانون المدني","year":2023,"provenance":"official","review":"pending","rights":"cleared","file":null},
+{"id":"demo-w-pen","title":"مثال: دليل منهجي لتحرير الاستشارة","stage":"written","subject":"القانون الجزائي","year":2025,"provenance":"community","review":"verified","rights":"cleared","file":null},
+{"id":"demo-o-com","title":"مثال: إفادة حول الاختبار الشفاهي","stage":"oral","subject":"القانون التجاري","year":2024,"provenance":"archive","review":"pending","rights":"cleared","file":null}
+]
